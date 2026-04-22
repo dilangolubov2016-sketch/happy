@@ -1,7 +1,7 @@
 <xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="Mn]qySS-N|nmD~26W.):" x="0" y="0"><statement name="HANDLER"><block type="device_show_number" id="jAI^Oyn8#S?^^+{8?Q@s"><value name="number"><shadow type="math_number" id="C2y|y4w}PeL]0ke+q,y9"><field name="NUM">3</field></shadow></value><next><block type="device_pause" id="tZX2do`@qu.}h8XBhFm@"><value name="pause"><shadow type="timePicker" id="ufr=$}zD@c(o;xcg|mL1"><field name="ms">100</field></shadow></value><next><block type="device_show_number" id="z4f_zM1cPu+~=k5RdA.x"><value name="number"><shadow type="math_number" id="cXt@qF_UDzaNXIScmjeb"><field name="NUM">2</field></shadow></value><next><block type="device_pause" id="Ny1Y;k~C0lG6fSCak}Mp"><value name="pause"><shadow type="timePicker" id="=(;vEL#y*5j.BfGcs:,e"><field name="ms">100</field></shadow></value><next><block type="device_show_number" id="Wkm[yTQ}Mnv%njTp^;UP"><value name="number"><shadow type="math_number" id="d1L}AmQgehzgJHZlzkNA"><field name="NUM">1</field></shadow></value><next><block type="device_pause" id="trMpyHZzIeWJY[{#gqna"><value name="pause"><shadow type="timePicker" id="garMdnEze-#huBCsEPZr"><field name="ms">100</field></shadow></value><next><block type="device_show_number" id="1^5tC}y!JQ[DeO0*~~he"><value name="number"><shadow type="math_number" id="Oh4dsO*;0t6ug^BpIWTe"><field name="NUM">0</field></shadow></value><next><block type="device_pause" id="K2A|d%p@L0f0lzrcS8;8"><value name="pause"><shadow type="timePicker" id="KeL7U};qd=xLpjaqS/vz"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="D?+4GYI{*hqAC~W-SH{p"><field name="LEDS">`
-        . . # . . 
-        . . # . . 
+        . . . . . 
+        . # . # . 
+        # # # # # 
         . # # # . 
-        # # # # . 
-        . . . . .
+        . . # . .
         `</field><next><block type="device_pause" id="!Y6V79uqIyD@Bjo%gORW"><value name="pause"><shadow type="timePicker" id="czNg=u#v)i6BQf7v6tw3"><field name="ms">50000</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
